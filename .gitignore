@@ -1,0 +1,58 @@
+# ---- Datasets and preprocessed cache (regenerated from ModelNet10) ----
+# The 187 MB feature cache is derived data; it rebuilds automatically on first run.
+data/cache/
+data/ModelNet10/
+data/modelnet10/
+*.off
+*.zip
+*.tar
+*.tar.gz
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- LaTeX: push only the compiled report PDF, not the sources ----
+*.tex
+*.sty
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb
+report/pass1.log
+report/pass2.log
+
+# ---- Figures: keep only PNG (drop generated PDFs and the TikZ sources) ----
+figures/*.pdf
+figures/tikz/
+
+# ---- OS / editor cruft ----
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
